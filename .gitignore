@@ -1,0 +1,38 @@
+# Python 快取
+__pycache__/
+*.py[cod]
+*$py.class
+
+# PyInstaller 建置結果
+build/
+dist/
+
+# Windows 執行檔
+*.exe
+
+# Calibre 相關檔案
+Calibre2/
+calibre/
+
+# 測試用電子書與輸出檔
+*.epub
+*.pdf
+
+# Python 虛擬環境
+venv/
+.venv/
+env/
+
+# 編輯器設定
+.vscode/
+.idea/
+
+# Windows 及系統檔案
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# 暫存檔
+*.tmp
+*.log
+*.bak
